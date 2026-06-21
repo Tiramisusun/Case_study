@@ -118,3 +118,4 @@ seed-fixture: cd backend && pip3 install -r requirements.txt && python3 ../scrip
 
 验证方式是手工 curl + 浏览器走查，见 [docs/iteration.md](docs/iteration.md) 中给出的用例：覆盖各表单端点的正常提交、非法输入（如 lat 超出范围、外键 merchant_id 不存在）、聚合接口在不同 bbox/zoom 下的返回数量与耗时，以及 docker compose 全链路（浏览器 → nginx → backend → postgres）的写入验证。`make seed-fixture` 生成的小数据集（~100 行）可用于快速手工验证，无需等待 10w+ 全量 seed。
 
+Contributor: Xiya Sun
